@@ -1,0 +1,1 @@
+const result = addNumber( 2,2);
